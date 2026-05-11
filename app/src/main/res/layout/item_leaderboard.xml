@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_sm"
+    android:orientation="horizontal"
+    android:background="@color/surface_container_lowest"
+    android:padding="@dimen/spacing_md"
+    android:gravity="center_vertical">
+
+    <!-- Rank Number -->
+    <TextView
+        android:id="@+id/tvRank"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:gravity="center"
+        android:text="#4"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginEnd="@dimen/spacing_md" />
+
+    <!-- Avatar Circle -->
+    <FrameLayout
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginEnd="@dimen/spacing_sm">
+
+        <View
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_circle_secondary" />
+
+        <TextView
+            android:id="@+id/tvInitials"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:text="RP"
+            android:textColor="@color/on_secondary_container"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Name + Count -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDonorName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rahul Patil"
+            android:textColor="@color/on_surface"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvContribCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3 contributions"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Total Amount -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/tvTotalAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹25,000"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="end" />
+
+        <!-- Top-10 Badge -->
+        <ImageView
+            android:id="@+id/ivBadge"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_star"
+            android:contentDescription="Top 10 badge"
+            android:layout_gravity="end"
+            android:visibility="gone"
+            android:tint="@color/primary" />
+    </LinearLayout>
+
+</LinearLayout>

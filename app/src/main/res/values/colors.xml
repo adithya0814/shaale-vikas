@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Green Palette -->
+    <color name="primary">#006b29</color>
+    <color name="on_primary">#ffffff</color>
+    <color name="primary_container">#0c8738</color>
+    <color name="on_primary_container">#f7fff2</color>
+    <color name="primary_fixed">#8efa9b</color>
+    <color name="primary_fixed_dim">#72dd82</color>
+    <color name="on_primary_fixed">#002108</color>
+    <color name="on_primary_fixed_variant">#00531e</color>
+    <color name="inverse_primary">#72dd82</color>
+
+    <!-- Secondary Green Palette -->
+    <color name="secondary">#206c2b</color>
+    <color name="on_secondary">#ffffff</color>
+    <color name="secondary_container">#a3f2a1</color>
+    <color name="on_secondary_container">#25712f</color>
+    <color name="secondary_fixed">#a6f5a4</color>
+    <color name="secondary_fixed_dim">#8bd88a</color>
+    <color name="on_secondary_fixed">#002105</color>
+    <color name="on_secondary_fixed_variant">#005317</color>
+
+    <!-- Tertiary Palette -->
+    <color name="tertiary">#4d6056</color>
+    <color name="on_tertiary">#ffffff</color>
+    <color name="tertiary_container">#65796e</color>
+    <color name="on_tertiary_container">#f5fff7</color>
+    <color name="tertiary_fixed">#d2e8da</color>
+    <color name="tertiary_fixed_dim">#b6ccbe</color>
+    <color name="on_tertiary_fixed">#0d1f17</color>
+    <color name="on_tertiary_fixed_variant">#384b41</color>
+
+    <!-- Error -->
+    <color name="error">#ba1a1a</color>
+    <color name="on_error">#ffffff</color>
+    <color name="error_container">#ffdad6</color>
+    <color name="on_error_container">#93000a</color>
+
+    <!-- Surface / Background -->
+    <color name="background">#f5fbf0</color>
+    <color name="on_background">#171d17</color>
+    <color name="surface">#f5fbf0</color>
+    <color name="on_surface">#171d17</color>
+    <color name="surface_variant">#dee4da</color>
+    <color name="on_surface_variant">#3f4a3e</color>
+    <color name="surface_dim">#d6dcd2</color>
+    <color name="surface_bright">#f5fbf0</color>
+    <color name="surface_container_lowest">#ffffff</color>
+    <color name="surface_container_low">#eff5eb</color>
+    <color name="surface_container">#eaf0e5</color>
+    <color name="surface_container_high">#e4eadf</color>
+    <color name="surface_container_highest">#dee4da</color>
+    <color name="inverse_surface">#2c322b</color>
+    <color name="inverse_on_surface">#edf3e8</color>
+    <color name="surface_tint">#006e2a</color>
+
+    <!-- Outline -->
+    <color name="outline">#6e7a6d</color>
+    <color name="outline_variant">#becaba</color>
+
+    <!-- Medal Colors -->
+    <color name="gold">#FFD700</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+
+    <!-- Splash gradient -->
+    <color name="splash_start">#006b29</color>
+    <color name="splash_end">#004d1e</color>
+</resources>

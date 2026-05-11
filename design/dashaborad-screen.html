@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shaale-Vikas Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#eff5eb",
+                    "outline-variant": "#becaba",
+                    "inverse-on-surface": "#edf3e8",
+                    "background": "#f5fbf0",
+                    "outline": "#6e7a6d",
+                    "secondary-fixed": "#a6f5a4",
+                    "inverse-primary": "#72dd82",
+                    "secondary-container": "#a3f2a1",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f5fbf0",
+                    "on-primary-fixed": "#002108",
+                    "on-secondary-fixed-variant": "#005317",
+                    "primary-fixed-dim": "#72dd82",
+                    "error-container": "#ffdad6",
+                    "surface": "#f5fbf0",
+                    "surface-variant": "#dee4da",
+                    "on-surface": "#171d17",
+                    "on-secondary-fixed": "#002105",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#dee4da",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#8bd88a",
+                    "on-tertiary-fixed": "#0d1f17",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#8efa9b",
+                    "tertiary-fixed": "#d2e8da",
+                    "secondary": "#206c2b",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#4d6056",
+                    "primary": "#006b29",
+                    "surface-container": "#eaf0e5",
+                    "inverse-surface": "#2c322b",
+                    "surface-dim": "#d6dcd2",
+                    "surface-tint": "#006e2a",
+                    "on-tertiary-fixed-variant": "#384b41",
+                    "on-surface-variant": "#3f4a3e",
+                    "on-secondary-container": "#25712f",
+                    "surface-container-high": "#e4eadf",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#00531e",
+                    "on-background": "#171d17",
+                    "primary-container": "#0c8738",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b6ccbe",
+                    "tertiary-container": "#65796e",
+                    "on-tertiary-container": "#f5fff7",
+                    "on-primary-container": "#f7fff2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "20dp": "20px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin-mobile": "20px",
+                    "md": "16px",
+                    "base": "4px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Lexend"],
+                    "label-lg": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "display-lg": ["Lexend"],
+                    "title-lg": ["Lexend"],
+                    "body-md": ["Public Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-lg": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .progress-bar-gradient {
+            background: linear-gradient(90deg, #006b29 0%, #0c8738 100%);
+        }
+        .fab-gradient {
+            background: linear-gradient(135deg, #006b29 0%, #1b8e3e 100%);
+        }
+        body {
+            background-color: #f5fbf0;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface selection:bg-secondary-container">
+<!-- Top AppBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-sm flex justify-between items-center w-full px-margin-mobile py-sm max-w-full sticky top-0 z-50">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly individual with a clean, minimalist aesthetic. The lighting is soft and natural, emphasizing a trustworthy and empathetic character. The background is a simple, neutral tone that aligns with a high-end, corporate Material 3 design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWo5llHf7s3dsIU6h3bCvGYZ4bq-947L9kx8HUmHMFH-U_KAqd49sBo3xJmM_QqatBH25Tmc3yPLKFLCW2H9BWhfruVpdhpzcmjJn88UiOFseiuMRuxqx_imTpAyUAw4tEZLyzg74FcjGHV1DGKdYIXr25yzjFuvkgwgJb4QS0aBv0wtYJJtB6tV3bpemgMH7C0akBA_GgJkmFWLnM9Ez_NfXYJ08nmKVnI6e-GgvN1OXICgPQqjitmjUYENZniIvitPLVDBpZkQ"/>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Shaale-Vikas</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-2 rounded-full hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:opacity-80 active:scale-95">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">notifications</span>
+</button>
+</div>
+</header>
+<main class="px-margin-mobile pt-lg pb-32 max-w-4xl mx-auto">
+<!-- Greeting & Search -->
+<section class="mb-lg">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-md">Namaste, Alumni</h2>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest border-none rounded-xl shadow-sm focus:ring-2 focus:ring-primary transition-all font-body-lg text-body-lg text-on-surface" placeholder="Search for schools or projects..." type="text"/>
+</div>
+</section>
+<!-- Main Content: Need Cards -->
+<div class="flex flex-col gap-lg">
+<!-- Urgent Need Card -->
+<article class="bg-surface-container-lowest rounded-20dp overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.06)] group hover:shadow-[0_8px_20px_rgba(27,142,62,0.1)] transition-all">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright and airy classroom in a rural setting, filled with wooden desks and sunlight streaming through large windows. The mood is hopeful and academic, captured in a modern, clean documentary style with vibrant green accents. The scene reflects institutional reliability and the potential for educational growth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRzl7EY9ZyYlj1QjCBwa7EChnuMxDEeI8EkY1sKxY8khWOwtKOr7Hr9SPpb5jT7PejzWHBR5XwB-iCFTKk52ZzMo8N0j96g9w6RZvaL37Zn0uyBSiToZGrrrylYWrwBCnZxhbVZmVtjpCj77kZMMN2uKSmyIgSYVrbgGbr8TPIkBoddINHS_yMRlawWfLdpurzd6cMYUp3Ma4d-hnL2afH8F1zEFkUdA7znI4D-IidOyZv1tOz8XydSBmCsdlB_kDci7NCSUyjrA"/>
+<div class="absolute top-4 left-4 bg-error text-on-error px-3 py-1 rounded-full text-label-lg font-label-lg flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                        Urgent
+                    </div>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface flex-1 pr-2">New Science Lab Equipment</h3>
+<span class="text-primary font-bold">₹12,400 left</span>
+</div>
+<p class="text-on-surface-variant text-body-md mb-md">Zilla Parishad Primary School, Hunsur</p>
+<div class="space-y-sm">
+<div class="flex justify-between text-label-lg">
+<span class="text-outline">15% Funded</span>
+<span class="text-primary">Target: ₹15,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full progress-bar-gradient" style="width: 15%"></div>
+</div>
+</div>
+<div class="mt-md flex gap-sm">
+<button class="flex-1 fab-gradient text-on-primary py-3 rounded-xl font-label-lg transition-all active:scale-95 shadow-md">Donate Now</button>
+<button class="px-4 py-3 bg-secondary-container text-on-secondary-container rounded-xl font-label-lg hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Standard Need Card 2 -->
+<article class="bg-surface-container-lowest rounded-20dp overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.06)] group hover:shadow-[0_8px_20px_rgba(27,142,62,0.1)] transition-all">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A row of clean, functioning toilets in a newly renovated school sanitation block. The lighting is high-key and surgical, emphasizing hygiene and institutional care. The color palette uses crisp whites and soothing deep greens, projecting a sense of dignity and professional maintenance in a rural school infrastructure project." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYKIW65g8hHjuo14wqXR6mcZEwsG2d8_S35r2yQ51IcZiG_sV0S4Q3GQfju2Q08iVLbCl23TmRMAXe3_7IY-X_JyuwDKToFxZvekO2LEl0oZmIskpYWkhWjEawnw-f24_opDW8-PeZYBnW14LuDLOrnOehW-Ga4khV6UcpRYtTOPIInzSLYDjNwr2oCurDvP5ubDS80vn3B8kHzuQz3SWwbGlf1ul_ntJpiVcmczzXxSfdMbAMvFOF0bzuRvo7FB-U_ne7etfbNA"/>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface flex-1 pr-2">Clean Water &amp; Sanitation</h3>
+<span class="text-primary font-bold">₹45,000 left</span>
+</div>
+<p class="text-on-surface-variant text-body-md mb-md">Government High School, Mandya</p>
+<div class="space-y-sm">
+<div class="flex justify-between text-label-lg">
+<span class="text-outline">60% Funded</span>
+<span class="text-primary">Target: ₹1,12,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full progress-bar-gradient" style="width: 60%"></div>
+</div>
+</div>
+<div class="mt-md flex gap-sm">
+<button class="flex-1 fab-gradient text-on-primary py-3 rounded-xl font-label-lg transition-all active:scale-95 shadow-md">Donate Now</button>
+<button class="px-4 py-3 bg-secondary-container text-on-secondary-container rounded-xl font-label-lg hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Need Card 3 -->
+<article class="bg-surface-container-lowest rounded-20dp overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.06)] group hover:shadow-[0_8px_20px_rgba(27,142,62,0.1)] transition-all">
+<div class="relative h-48 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a stack of brand-new, colorful textbooks on a wooden surface with a soft-focus background of a vibrant library. The scene is lit with warm, inviting natural light, highlighting the textures of the paper and the high-quality print. The aesthetic is sophisticated and educational, using a palette of greens and neutral wood tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH4j9sdZsHqbi3ydf1sn7-XlsotO8deV6n8oTOFrz-KG7vhkVt7ugbexf0uAZbENT_OZQFrqDIuUyGHZztxLHY-YILlP6O16du7EGrWGKgQQhpXZF3Ycdp1VUFx8DVnLJgn_Gbqm9tYfKfoU04BapXxicL3HEEaVUZKzMTpmO7Ef4P3f-T-j_i2hhk7q9eQv96UAlcuaf9MNvyP8bcZ2PSrrEOhoJ0LMBSPs-iEZ08uMc5GXn1T9cQ-z1lvvtLAIYIl3M1dBNVog"/>
+<div class="absolute top-4 left-4 bg-error text-on-error px-3 py-1 rounded-full text-label-lg font-label-lg flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                        Urgent
+                    </div>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface flex-1 pr-2">Library Books Refresh</h3>
+<span class="text-primary font-bold">₹8,500 left</span>
+</div>
+<p class="text-on-surface-variant text-body-md mb-md">Model Public School, Belagavi</p>
+<div class="space-y-sm">
+<div class="flex justify-between text-label-lg">
+<span class="text-outline">5% Funded</span>
+<span class="text-primary">Target: ₹9,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full progress-bar-gradient" style="width: 5%"></div>
+</div>
+</div>
+<div class="mt-md flex gap-sm">
+<button class="flex-1 fab-gradient text-on-primary py-3 rounded-xl font-label-lg transition-all active:scale-95 shadow-md">Donate Now</button>
+<button class="px-4 py-3 bg-secondary-container text-on-secondary-container rounded-xl font-label-lg hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button aria-label="Add project" class="fixed right-margin-mobile bottom-24 fab-gradient text-on-primary w-14 h-14 rounded-2xl flex items-center justify-center shadow-xl z-50 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-md pt-sm bg-surface-container-lowest dark:bg-surface-container-low shadow-[0_-4px_12px_rgba(0,0,0,0.06)] rounded-t-xl">
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-weight="fill">school</span>
+<span class="font-label-lg text-label-lg">Needs</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-lg text-label-lg">Add</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-lg text-label-lg">Impact</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">military_tech</span>
+<span class="font-label-lg text-label-lg">Hall of Fame</span>
+</button>
+</nav>
+</body></html>

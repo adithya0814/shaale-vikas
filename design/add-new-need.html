@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add New Need - Shaale-Vikas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#eff5eb",
+                      "outline-variant": "#becaba",
+                      "inverse-on-surface": "#edf3e8",
+                      "background": "#f5fbf0",
+                      "outline": "#6e7a6d",
+                      "secondary-fixed": "#a6f5a4",
+                      "inverse-primary": "#72dd82",
+                      "secondary-container": "#a3f2a1",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f5fbf0",
+                      "on-primary-fixed": "#002108",
+                      "on-secondary-fixed-variant": "#005317",
+                      "primary-fixed-dim": "#72dd82",
+                      "error-container": "#ffdad6",
+                      "surface": "#f5fbf0",
+                      "surface-variant": "#dee4da",
+                      "on-surface": "#171d17",
+                      "on-secondary-fixed": "#002105",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#dee4da",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed-dim": "#8bd88a",
+                      "on-tertiary-fixed": "#0d1f17",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#8efa9b",
+                      "tertiary-fixed": "#d2e8da",
+                      "secondary": "#206c2b",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#4d6056",
+                      "primary": "#006b29",
+                      "surface-container": "#eaf0e5",
+                      "inverse-surface": "#2c322b",
+                      "surface-dim": "#d6dcd2",
+                      "surface-tint": "#006e2a",
+                      "on-tertiary-fixed-variant": "#384b41",
+                      "on-surface-variant": "#3f4a3e",
+                      "on-secondary-container": "#25712f",
+                      "surface-container-high": "#e4eadf",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#00531e",
+                      "on-background": "#171d17",
+                      "primary-container": "#0c8738",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#b6ccbe",
+                      "tertiary-container": "#65796e",
+                      "on-tertiary-container": "#f5fff7",
+                      "on-primary-container": "#f7fff2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "margin-mobile": "20px",
+                      "md": "16px",
+                      "base": "4px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Lexend"],
+                      "label-lg": ["Public Sans"],
+                      "body-lg": ["Public Sans"],
+                      "display-lg": ["Lexend"],
+                      "title-lg": ["Lexend"],
+                      "body-md": ["Public Sans"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-lg": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #becaba;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-sm docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile py-sm max-w-full">
+<div class="flex items-center gap-md">
+<img alt="Logo" class="w-8 h-8 rounded-full" data-alt="The Shaale-Vikas logo designed in a modern, minimal NGO style. It features a stylized green tree forming the shape of an open book, symbolizing education and growth. The background is a clean, solid white, emphasizing the vibrant primary green tones of the icon. This flat design aesthetic aligns with Material 3 principles of clarity and institutional trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArMaEbwb16C03CRwFJr5nWXG3lm8XdYoJn8qT4JAmtqfh5okDQmtm6qQCxAvI9e3Mh20EGA2j16V0SyRvg0R0j3J582s6ZJl2s4BeuuPAbTFvXNtkc8BK0Ooa7zExEWjM3msgNtpo16-GnYgq0AMQa7M0UIvnZcJMdpEtuodanWTMG4KS3aq3_l5trLd1f6MoUkO4KMdrnwpEfIzv_7A7YGhTSmjY3l7txwB1WhD8eV7gWxOpzlv09XNDA34kHy0_ZINXZ098CaQ"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Shaale-Vikas</span>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A professional headshot avatar of a school administrator in a clean digital illustration style. The character has a friendly expression, wearing minimalist business casual attire. The background is a soft, muted green, harmonizing with the overall brand palette of Shaale-Vikas. This illustration is bright, modern, and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwUevYhFIF_FLU5jXI_Kys_jWG0-UjTkkSkrj2PTLJ9L1-JzLNJT9NPHH4BD7txZ-fcDWcH7uOuTby5XOPbfTFR3ZCKtLFuFKeciX_bEXhetl_XU0gxcNmu5_a-jhuy1_xnhU5Ic5Nj0QXuCN-FA2EAbCp_z6LM3aGE0TXi-E3V_LVNmJk_tViBuRg2vpaQzMr80uOqdiKxyEIkFREUXFL7hwkEa7qJFDOvFVM-gqLRKOKwAckxbEjdc9BUNzrYpUOgnkhJ2Z5Lw"/>
+</div>
+</div>
+</div>
+</header>
+<main class="px-margin-mobile pt-lg max-w-2xl mx-auto">
+<div class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs">Post a New Need</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Detail your school project to attract community support.</p>
+</div>
+<form class="space-y-lg">
+<!-- Project Title Section -->
+<div class="glass-card rounded-[20px] p-md">
+<label class="block font-label-lg text-label-lg text-primary mb-sm">Project Title</label>
+<input class="w-full bg-[#F5F7FA] border-none focus:ring-2 focus:ring-primary rounded-xl p-md font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant" placeholder="e.g., Solar Panel Installation for Class 5" type="text"/>
+</div>
+<!-- Description Section -->
+<div class="glass-card rounded-[20px] p-md">
+<label class="block font-label-lg text-label-lg text-primary mb-sm">Project Description</label>
+<textarea class="w-full bg-[#F5F7FA] border-none focus:ring-2 focus:ring-primary rounded-xl p-md font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant" placeholder="Describe the impact this project will have on your students..." rows="4"></textarea>
+</div>
+<!-- Target Amount & Meta -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="glass-card rounded-[20px] p-md">
+<label class="block font-label-lg text-label-lg text-primary mb-sm">Target Amount (₹)</label>
+<div class="relative">
+<span class="absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant font-bold">₹</span>
+<input class="w-full bg-[#F5F7FA] border-none focus:ring-2 focus:ring-primary rounded-xl pl-xl pr-md py-md font-body-lg text-body-lg text-on-surface placeholder:text-outline-variant" placeholder="50,000" type="number"/>
+</div>
+</div>
+<div class="glass-card rounded-[20px] p-md">
+<label class="block font-label-lg text-label-lg text-primary mb-sm">Category</label>
+<select class="w-auto bg-[#F5F7FA] border-none focus:ring-2 focus:ring-primary rounded-xl p-md font-body-lg text-body-lg text-on-surface appearance-none pr-xl w-full">
+<option>Infrastructure</option>
+<option>Stationery</option>
+<option>Technology</option>
+<option>Sports</option>
+</select>
+</div>
+</div>
+<!-- Media Upload Section -->
+<div class="glass-card rounded-[20px] p-md">
+<div class="flex justify-between items-center mb-md">
+<label class="font-label-lg text-label-lg text-primary">Media Gallery (Up to 5)</label>
+<span class="font-label-lg text-label-lg text-outline-variant">2/5 selected</span>
+</div>
+<div class="flex gap-md overflow-x-auto pb-sm custom-scrollbar">
+<!-- Upload Trigger -->
+<button class="flex-shrink-0 w-24 h-24 rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center gap-xs hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-primary">add_a_photo</span>
+<span class="font-label-lg text-[10px] text-primary">Add Media</span>
+</button>
+<!-- Preview Item 1 -->
+<div class="flex-shrink-0 w-24 h-24 rounded-xl overflow-hidden relative group">
+<img alt="School classroom" class="w-full h-full object-cover" data-alt="A bright, airy rural classroom in India with wooden benches and colorful educational posters on the walls. Warm morning sunlight streams through the windows, creating a hopeful and studious atmosphere. The photo is taken from a low angle, emphasizing the clean, well-maintained environment. The color palette features earthy tones and vibrant primary colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhPyyWky97a0z7vxo2D7G6OSNxHGU21MDS58mO7oM7ITKR8SoxU1v7oZhfMbfAdAQmWhs0C8sdP0fF0O2oyLWFu7QNqrhh-LSJRliY5GxVyB60Pj-PoQP5SiOhnjQeL1d7-1bbC9dNxSZF_6IkANDYzGjqur5FXNefUrpWQ2i0_qpSq1CfuU6K-zayBzk7d4qZu4HBl0b3EHH1rbzA15I5lyVDSrpxb1a6wajZ1XqtjrGfJ93g8m6_QIM0IB10Y7QB6Pek_X3Ykw"/>
+<button class="absolute top-1 right-1 bg-error text-white rounded-full p-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Preview Item 2 -->
+<div class="flex-shrink-0 w-24 h-24 rounded-xl overflow-hidden relative group">
+<img alt="Happy students" class="w-full h-full object-cover" data-alt="A candid, high-quality photograph of young students in green school uniforms smiling while working on a science project. The lighting is natural and soft, highlighting the joy and curiosity on their faces. The background shows a modern school courtyard with lush greenery, maintaining the Shaale-Vikas brand's emphasis on growth and community." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNLTNSijNreS1l586k2x5v-DCjSgty0manxWP-6-UvMDPrOGQ6HZRvwlcy8i05fCEFWxkbYwdt0Qss-e6VVZSLlMlnwDC7lME6leT0phU_15NCTZmxHgWeVbCfH7DI6gBflOewyUPAQI6Mgpb2GPz_Ipf6ysJU0pnB7NIhC6apEIUtsEIYVyrIqOCT2UMiyUpmRBXFFJl0y6PcjWn8DPq-8GpA05eOwnvLarKcpG9T3xkuesVgK8fVErdvU2MaKAF9SBXdT-atlQ"/>
+<button class="absolute top-1 right-1 bg-error text-white rounded-full p-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex gap-md pt-md">
+<button class="flex-1 py-md rounded-xl bg-secondary-container text-on-secondary-container font-headline-md text-body-lg font-semibold hover:opacity-80 transition-all flex items-center justify-center gap-sm" type="button">
+<span class="material-symbols-outlined">visibility</span>
+                    Preview
+                </button>
+<button class="flex-1 py-md rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-headline-md text-body-lg font-bold shadow-lg shadow-primary/20 active:scale-95 transition-all flex items-center justify-center gap-sm" type="submit">
+<span class="material-symbols-outlined">cloud_upload</span>
+                    Save Project
+                </button>
+</div>
+</form>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-md pt-sm bg-surface-container-lowest dark:bg-surface-container-low shadow-[0_-4px_12px_rgba(0,0,0,0.06)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-label-lg text-label-lg">Needs</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-label-lg text-label-lg">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-lg text-label-lg">Impact</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-variant transition-all" href="#">
+<span class="material-symbols-outlined">military_tech</span>
+<span class="font-label-lg text-label-lg">Hall of Fame</span>
+</a>
+</nav>
+</body></html>

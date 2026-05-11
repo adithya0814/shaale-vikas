@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="tagline">Support Your School</string>
+    <string name="empowering">Empowering Communities</string>
+    <string name="back">Back</string>
+
+    <!-- Role Selection -->
+    <string name="select_role">Select Your Role</string>
+    <string name="welcome_message">Welcome to Shaale-Vikas</string>
+    <string name="choose_journey">Choose your journey to begin empowering rural education.</string>
+    <string name="admin_title">Admin (Headmaster)</string>
+    <string name="admin_description">Manage school development needs and oversee progress of ongoing infrastructure projects.</string>
+    <string name="alumni_title">Alumni</string>
+    <string name="alumni_description">Support your alma mater by contributing to projects and tracking collective impact.</string>
+    <string name="access_dashboard">Access Dashboard</string>
+    <string name="explore_needs">Explore Needs</string>
+
+    <!-- Dashboard -->
+    <string name="namaste_admin">Namaste, Admin 🙏</string>
+    <string name="namaste_alumni">Namaste, Alumni 🙏</string>
+    <string name="search_hint">Search for schools or projects…</string>
+    <string name="add_project">Add Project</string>
+    <string name="no_needs_found">No needs found. Admin can add a new project.</string>
+
+    <!-- Need Card -->
+    <string name="funded_format">%d%% Funded</string>
+    <string name="target_format">Target: ₹%s</string>
+    <string name="left_format">₹%s left</string>
+    <string name="urgent">Urgent</string>
+    <string name="active">Active</string>
+    <string name="completed">Completed</string>
+    <string name="view_details">View Details</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="mark_completed">Mark Completed</string>
+
+    <!-- Add/Edit Need -->
+    <string name="post_new_need">Post a New Need</string>
+    <string name="edit_need">Edit Need</string>
+    <string name="project_title">Project Title</string>
+    <string name="title_hint">e.g., Solar Panel Installation for Class 5</string>
+    <string name="project_description">Project Description</string>
+    <string name="description_hint">Describe the impact this project will have on your students…</string>
+    <string name="target_amount">Target Amount (₹)</string>
+    <string name="category">Category</string>
+    <string name="media_gallery">Media Gallery (Up to 5)</string>
+    <string name="add_media">Add Media</string>
+    <string name="add_video">Add Video</string>
+    <string name="preview">Preview</string>
+    <string name="save_project">Save Project</string>
+    <string name="images_selected_format">%d/5 selected</string>
+    <string name="max_images_error">You can only add up to 5 images.</string>
+    <string name="fill_all_fields">Please fill all required fields.</string>
+    <string name="amount_must_be_positive">Amount must be greater than 0.</string>
+
+    <!-- Need Details -->
+    <string name="project_overview">Project Overview</string>
+    <string name="work_updates">Work Updates</string>
+    <string name="work_in_progress">Work in Progress</string>
+    <string name="recent_patrons">Recent Patrons</string>
+    <string name="view_all">View All</string>
+    <string name="pledge_support">Pledge Support</string>
+    <string name="target_goal">Target Goal</string>
+    <string name="remaining">Remaining</string>
+    <string name="donors_format">%d Donors</string>
+    <string name="mark_as_completed">Mark as Completed</string>
+
+    <!-- Pledge Dialog -->
+    <string name="pledge_title">Pledge Your Support</string>
+    <string name="donor_name_hint">Your Full Name</string>
+    <string name="donation_amount_hint">Amount (₹)</string>
+    <string name="support_type">Support Type</string>
+    <string name="submit_pledge">Submit Pledge</string>
+    <string name="amount_exceeds_remaining">Amount exceeds remaining needed.</string>
+    <string name="pledge_success">Thank you for your support! 🙏</string>
+
+    <!-- Impact -->
+    <string name="our_impact">Our Impact</string>
+    <string name="impact_subtitle">Witness the transformation of rural education through collective alumni action.</string>
+    <string name="overall_impact">Overall Impact</string>
+    <string name="schools_completed_format">%d Schools</string>
+    <string name="funds_raised">Funds Raised</string>
+    <string name="active_alumni">Active Alumni</string>
+    <string name="completed_projects">Completed Projects</string>
+    <string name="before">Before</string>
+    <string name="after">After</string>
+    <string name="view_success_story">View Success Story</string>
+    <string name="alumni_contributors">Alumni Contributors</string>
+
+    <!-- Hall of Fame -->
+    <string name="hall_of_fame">Hall of Fame</string>
+    <string name="hall_subtitle">Celebrating the alumni who fuel the future of our schools.</string>
+    <string name="rising_contributors">Rising Contributors</string>
+    <string name="gold">Gold</string>
+    <string name="silver">Silver</string>
+    <string name="bronze">Bronze</string>
+    <string name="community_appreciation">Community Appreciation</string>
+    <string name="appreciation_quote">"Your contributions have provided over 450 students with clean drinking water and modern computer labs this year. Thank you for giving back to where your journey began."</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_needs">Needs</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_impact">Impact</string>
+    <string name="nav_hall">Hall of Fame</string>
+
+    <!-- Confirm dialog -->
+    <string name="confirm_delete">Delete Need</string>
+    <string name="confirm_delete_message">Are you sure you want to delete this need?</string>
+    <string name="confirm_complete">Mark as Completed</string>
+    <string name="confirm_complete_message">Mark this project as completed? This will move it to the Impact tab.</string>
+    <string name="yes_delete">Delete</string>
+    <string name="yes_complete">Mark Completed</string>
+    <string name="cancel">Cancel</string>
+</resources>

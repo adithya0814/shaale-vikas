@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hall of Fame - Shaale-Vikas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f5fbf0;
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#eff5eb",
+                      "outline-variant": "#becaba",
+                      "inverse-on-surface": "#edf3e8",
+                      "background": "#f5fbf0",
+                      "outline": "#6e7a6d",
+                      "secondary-fixed": "#a6f5a4",
+                      "inverse-primary": "#72dd82",
+                      "secondary-container": "#a3f2a1",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f5fbf0",
+                      "on-primary-fixed": "#002108",
+                      "on-secondary-fixed-variant": "#005317",
+                      "primary-fixed-dim": "#72dd82",
+                      "error-container": "#ffdad6",
+                      "surface": "#f5fbf0",
+                      "surface-variant": "#dee4da",
+                      "on-surface": "#171d17",
+                      "on-secondary-fixed": "#002105",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#dee4da",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed-dim": "#8bd88a",
+                      "on-tertiary-fixed": "#0d1f17",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#8efa9b",
+                      "tertiary-fixed": "#d2e8da",
+                      "secondary": "#206c2b",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#4d6056",
+                      "primary": "#006b29",
+                      "surface-container": "#eaf0e5",
+                      "inverse-surface": "#2c322b",
+                      "surface-dim": "#d6dcd2",
+                      "surface-tint": "#006e2a",
+                      "on-tertiary-fixed-variant": "#384b41",
+                      "on-surface-variant": "#3f4a3e",
+                      "on-secondary-container": "#25712f",
+                      "surface-container-high": "#e4eadf",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed-variant": "#00531e",
+                      "on-background": "#171d17",
+                      "primary-container": "#0c8738",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed-dim": "#b6ccbe",
+                      "tertiary-container": "#65796e",
+                      "on-tertiary-container": "#f5fff7",
+                      "on-primary-container": "#f7fff2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "margin-mobile": "20px",
+                      "md": "16px",
+                      "base": "4px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Lexend"],
+                      "label-lg": ["Public Sans"],
+                      "body-lg": ["Public Sans"],
+                      "display-lg": ["Lexend"],
+                      "title-lg": ["Lexend"],
+                      "body-md": ["Public Sans"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-lg": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- Top AppBar -->
+<header class="bg-surface shadow-sm docked full-width top-0 z-40 fixed w-full">
+<div class="flex justify-between items-center w-full px-margin-mobile py-sm max-w-full">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="The Shaale-Vikas logo, a professional and minimalist emblem representing school growth. It features a stylized green tree with leaves forming the shape of a book, set against a clean white circular background. The lighting is bright and even, conveying trust, reliability, and modern NGO branding in a corporate yet empathetic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArMaEbwb16C03CRwFJr5nWXG3lm8XdYoJn8qT4JAmtqfh5okDQmtm6qQCxAvI9e3Mh20EGA2j16V0SyRvg0R0j3J582s6ZJl2s4BeuuPAbTFvXNtkc8BK0Ooa7zExEWjM3msgNtpo16-GnYgq0AMQa7M0UIvnZcJMdpEtuodanWTMG4KS3aq3_l5trLd1f6MoUkO4KMdrnwpEfIzv_7A7YGhTSmjY3l7txwB1WhD8eV7gWxOpzlv09XNDA34kHy0_ZINXZ098CaQ"/>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-primary">Shaale-Vikas</span>
+</div>
+<button class="material-symbols-outlined text-primary p-2 hover:bg-surface-container-high transition-colors rounded-full">notifications</button>
+</div>
+</header>
+<main class="flex-1 mt-16 mb-24 px-margin-mobile pt-lg">
+<!-- Hero Section / Header -->
+<div class="mb-lg text-center">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-xs">Hall of Fame</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Celebrating the alumni who fuel the future of our schools.</p>
+</div>
+<!-- Top 3 Podium (Asymmetric Bento Style) -->
+<div class="grid grid-cols-12 gap-md mb-xl">
+<!-- Rank 2 -->
+<div class="col-span-4 mt-8">
+<div class="bg-surface-container-lowest rounded-[20px] p-md shadow-sm flex flex-col items-center border-b-4 border-[#C0C0C0]">
+<div class="relative mb-sm">
+<img alt="Silver Medalist" class="w-16 h-16 rounded-full border-2 border-[#C0C0C0]" data-alt="A portrait-style digital avatar of a professional middle-aged man with short dark hair and glasses, wearing a formal light blue shirt. The background is a soft, solid pastel green. The overall aesthetic is clean, modern, and high-quality, fitting for a corporate social responsibility application's leaderboard section." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnKtwrmOEj11I7s8XfIYqpjIwtkAE8bbun3nxGSNpc0-gith6gd1UhMJd0rRg_T-sgwJFDVEzerXPPpNF8xQehyIbkPkEjdg97qbvh7YsUH8Ai4v18iiRnGsycZq6wBgDhu39USsRRIvKxpc_k56q6T6fUt6K_SYA_KmCn8WENx99Lh7nwMiw9iaYXqPuUuNjhkTJSLkKZjC--t4vML2unMoVfcmyDR2cjsrPu-IzpxtDwmBtcnswtPjkXo-T9gjwb_eHLV5_jKA"/>
+<div class="absolute -bottom-1 -right-1 bg-[#C0C0C0] text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">2</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface text-center truncate w-full">Rajesh K.</p>
+<p class="font-title-lg text-title-lg text-primary">₹85k</p>
+<span class="text-[10px] text-outline uppercase font-bold tracking-wider">Silver</span>
+</div>
+</div>
+<!-- Rank 1 -->
+<div class="col-span-4">
+<div class="bg-surface-container-lowest rounded-[20px] p-md shadow-lg flex flex-col items-center border-b-4 border-[#FFD700] scale-110">
+<div class="relative mb-sm">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-[#FFD700] material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</div>
+<img alt="Gold Medalist" class="w-20 h-20 rounded-full border-4 border-[#FFD700]" data-alt="A high-quality digital avatar of a smiling woman with long dark hair, wearing a professional green blazer. The background is a soft white with subtle grey gradients. The lighting is warm and welcoming, designed for a prestigious NGO hall of fame interface, maintaining a clean and professional corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBisplO7GPZ8j6EshR4lwkoflhxQYNhEO8GocqOw6PilzK9TNxMGuh4gTskDHDiIL37x2bYQPmP2Ws05dl0Wh9Yo4Clg_ntRRXCmuuBGdVat-FDCKudAubN8ranOVCgdR8aPp7yY264jfrH31KowK5p3RnHGjIFsMBZqI4XLj6e3l0Ps-_cR14b2Trqk4UyMacQ67cFFvXs7YG1UlaIOqqm-TUC5xcJ71Tmjczkxy1zQ5TyJVjO11qmdLLDipFt8CCuLcoSmwEEDg"/>
+<div class="absolute -bottom-1 -right-1 bg-[#FFD700] text-on-primary-fixed-variant text-[12px] font-bold px-2 py-1 rounded-full">1</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface text-center truncate w-full">Priya M.</p>
+<p class="font-title-lg text-title-lg text-primary">₹1.2L</p>
+<span class="text-[10px] text-primary uppercase font-bold tracking-wider">Gold</span>
+</div>
+</div>
+<!-- Rank 3 -->
+<div class="col-span-4 mt-12">
+<div class="bg-surface-container-lowest rounded-[20px] p-md shadow-sm flex flex-col items-center border-b-4 border-[#CD7F32]">
+<div class="relative mb-sm">
+<img alt="Bronze Medalist" class="w-14 h-14 rounded-full border-2 border-[#CD7F32]" data-alt="A friendly digital avatar of a man with a short beard and a kind expression, wearing a casual grey sweater. The background is a muted, light grey-green. The visual style is modern, minimalist, and perfectly aligned with a professional school-support platform's recognition system for donors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrZDQgd_ZN964EXg_3IfTBAdrSSDWWAT6nk06Yx1DsRVYFIkd1YclikhOl34ufz5z1RhcaQbmmey20wtaD3-gQctb9m5V_6YPjF6hyzEKeDqxjdKKOmCqxmRLLj9i5OzFjyLbkC0sra0K5MVMumU8q4tzfGu-MBWEZIClJxsWQfgX6lxv8hARnhc0pQNpiNQDAxoZR6jem5lxP3xDAl4_XtFzu287VAE1r5ROhrkHefW3XJXlS2sd1vYjErrq7oJPh9jG5ZayezA"/>
+<div class="absolute -bottom-1 -right-1 bg-[#CD7F32] text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">3</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface text-center truncate w-full">Anand S.</p>
+<p class="font-title-lg text-title-lg text-primary">₹50k</p>
+<span class="text-[10px] text-outline uppercase font-bold tracking-wider">Bronze</span>
+</div>
+</div>
+</div>
+<!-- Remaining Leaderboard -->
+<div class="space-y-sm mb-xl">
+<h2 class="font-title-lg text-title-lg text-on-surface px-base">Rising Contributors</h2>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-sm flex items-center gap-md">
+<span class="font-bold text-outline w-6 text-center">4</span>
+<img alt="Alumni Sunita" class="w-12 h-12 rounded-full" data-alt="A professional digital avatar of a woman with her hair in a bun, wearing elegant glasses and a simple necklace. Soft, natural lighting. The palette uses neutral tones to maintain focus on the individual, reflecting a respectful and institutional quality for a leaderboard UI in light mode." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw7t84Eb2Mb8jJGQLpvWIv5YNK2mVo-lw4Rr2SpNk0u2tC3sKT9lR75azWIxvKsRPgHoKbo135JCGCjTensx2FcRSjIX-zKf1PFtHphUslXzEe4lblv4ovtEHSqVdzd5Dk9NxkbmPSxOdSom8P-FvjsvkrLIl-ejkMaVgKvzPJ25avpMVNwkAqRU5JodEcFrI9FzEiQ8-VvL02yVuljHj2_AWlJFPp3CatD2UGcSdDTWCXTJLg5GR7BGjKWI7-dxkgWAdNnxms0w"/>
+<div class="flex-1">
+<p class="font-body-lg font-semibold text-on-surface">Sunita Rao</p>
+<p class="font-label-lg text-on-surface-variant">Class of '98</p>
+</div>
+<div class="text-right">
+<p class="font-title-lg text-primary">₹32k</p>
+<div class="flex gap-1 justify-end">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-sm flex items-center gap-md">
+<span class="font-bold text-outline w-6 text-center">5</span>
+<img alt="Alumni Vikram" class="w-12 h-12 rounded-full" data-alt="A digital avatar of a young professional man with a friendly smile, wearing a white collared shirt. The background is a crisp, light-grey. The art style is clean and flat, perfectly suitable for a modern mobile application focusing on community impact and educational support." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFdjTzpqSGhIXoKNI7X2RF8sZokYA6Ry302vkO3Y1dksoSWsyU7o8OhbVySJyTHdeJecMFMXkYIGPkCxL-R9VQGMWzjWRzZO2Nvb-4xnDwOpD0UU2OV46H1pCPZ3ZcYj_sBDalv61afoZWH5rcEeYbNa-wCpJSAmgCZ68KJ_vs9qVbj5eiBhgIaNDPnihx6VlM_SMPFHbkpKLbJ0ZVBJruicRhJGjLWhve6H7W-eunpkzxI75OGJYkz43vut0YjlxHTdR8yJATew"/>
+<div class="flex-1">
+<p class="font-body-lg font-semibold text-on-surface">Vikram Singh</p>
+<p class="font-label-lg text-on-surface-variant">Class of '05</p>
+</div>
+<div class="text-right">
+<p class="font-title-lg text-primary">₹28k</p>
+<div class="flex gap-1 justify-end">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-sm flex items-center gap-md">
+<span class="font-bold text-outline w-6 text-center">6</span>
+<img alt="Alumni Meera" class="w-12 h-12 rounded-full" data-alt="A professional digital avatar of a woman with wavy dark hair, wearing a maroon professional top. The background is a soft, solid light green. The overall visual style is consistent with high-end Material 3 design systems, emphasizing trust and institutional reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6aPElzqYFGlD6pGlE7gdr1G921Y9qaeh86-R7BBd84UliExXWNjGMUgxQJGpqyHX4qyepjEUJQu7l6WAmPZjSZzd4zUpZOF24lwIMxcQelK_5r_Wy2HpbcdkJbcRtTgkVxgVt94EJcohTePkAIAwwwGaPB67Z1jL_2fO4Kj4eviEPVvCrjYXGrpqGlTCrQ0jLG1lOoF8KbN4pAMOWkXhFmu6kyKrC32rzZMiSYBmJazkae6me9GhIsB_ZTZ__gPedlh1bCYPqWA"/>
+<div class="flex-1">
+<p class="font-body-lg font-semibold text-on-surface">Meera Iyer</p>
+<p class="font-label-lg text-on-surface-variant">Class of '10</p>
+</div>
+<div class="text-right">
+<p class="font-title-lg text-primary">₹15k</p>
+</div>
+</div>
+</div>
+<!-- Community Appreciation Section -->
+<div class="bg-primary-container rounded-[20px] p-lg text-on-primary-container relative overflow-hidden mb-lg">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary opacity-10 rounded-full"></div>
+<div class="relative z-10">
+<h3 class="font-title-lg text-title-lg mb-sm">Community Appreciation</h3>
+<p class="font-body-md text-body-md mb-md">"Your contributions have provided over 450 students with clean drinking water and modern computer labs this year. Thank you for giving back to where your journey began."</p>
+<div class="flex -space-x-2">
+<img alt="Beneficiary 1" class="w-8 h-8 rounded-full border-2 border-primary-container" data-alt="Portrait of a smiling young student in a clean school uniform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWl4RTOBRxSKx5WmRDNjXf1ruKHCklT8sTNSvC763NWtZY6O0uHI5KPT2e1T4nEKRHfFJuLcdBTZyd6aKwu8wEPVqSNi5lLHnIYCHVX2Ta5H-k1ScGfoBYxmiZ94r3Gw45vq357hqYZ0Iv6P-5wtIsZaknURjuBiaPg9frZbXNmNfwbhQoLlQKnji-CCw1TNFwSe-gCnmOR3J87ZZmWl2-RxBFYbCuV87OriqOHbfQvhA-wMDJvBLf79b2_W5e7l7n1Poctffx9A"/>
+<img alt="Beneficiary 2" class="w-8 h-8 rounded-full border-2 border-primary-container" data-alt="Portrait of a smiling young student in a clean school uniform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzkX6ItixpG0EKWWhRknzCXXU5iCGTTHeywROkByJbK8Z_nhI5Gt9ZYnE7hrEHYzUidM7ZIqvRzBPUoMPFhu65eVgx9d9L7YkY6gMHnEsHJX-nVwKfHX5oz__r0SV3ztu2-aT0zi3rPFpoL1HXsm_W6Rt101nSLrOsIbCrB1FGMRkCA7BN448H8SGe2iQ2gpebFgx59ZZkinWbrI6xAIok6u4HA_FEI64TqyisTHLBo1BgGoEbgB46-aPKWCWWlpssrtKZPCxaIQ"/>
+<img alt="Beneficiary 3" class="w-8 h-8 rounded-full border-2 border-primary-container" data-alt="Portrait of a smiling young student in a clean school uniform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGccaF9NBmaI-ChdUTJ8yDw_x-9GDwvxCCho0uasOv7mRh7tELIFbLxLsGZMm_htTETiAur_BdSX5H9LoWI32y7wteiOz9Y8f_L6lxZkTSf7vZpT1KpwY1qU70OzxUDH4mGpEeWMmP3CW5Gk3FbiKLcyEKrJf_FHE9eHt_H-7bpT0u_R-NWSno-0zH-SeCT1Vriab2adJktfuaSxQRoFFQ4n2yYppo2ub9ZnEPyYg4CMj0b8Fe7EP2ZxRgeQC-qunfEnlw-OTHzQ"/>
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-[10px] font-bold border-2 border-primary-container">+450</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-md pt-sm bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,0,0,0.06)] rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">school</span>
+<span class="font-label-lg text-label-lg">Needs</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-lg text-label-lg">Add</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-lg text-label-lg">Impact</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-label-lg text-label-lg">Hall of Fame</span>
+</button>
+</nav>
+</body></html>

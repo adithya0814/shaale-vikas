@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#eff5eb",
+                        "outline-variant": "#becaba",
+                        "inverse-on-surface": "#edf3e8",
+                        "background": "#f5fbf0",
+                        "outline": "#6e7a6d",
+                        "secondary-fixed": "#a6f5a4",
+                        "inverse-primary": "#72dd82",
+                        "secondary-container": "#a3f2a1",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f5fbf0",
+                        "on-primary-fixed": "#002108",
+                        "on-secondary-fixed-variant": "#005317",
+                        "primary-fixed-dim": "#72dd82",
+                        "error-container": "#ffdad6",
+                        "surface": "#f5fbf0",
+                        "surface-variant": "#dee4da",
+                        "on-surface": "#171d17",
+                        "on-secondary-fixed": "#002105",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#dee4da",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#8bd88a",
+                        "on-tertiary-fixed": "#0d1f17",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#8efa9b",
+                        "tertiary-fixed": "#d2e8da",
+                        "secondary": "#206c2b",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#4d6056",
+                        "primary": "#006b29",
+                        "surface-container": "#eaf0e5",
+                        "inverse-surface": "#2c322b",
+                        "surface-dim": "#d6dcd2",
+                        "surface-tint": "#006e2a",
+                        "on-tertiary-fixed-variant": "#384b41",
+                        "on-surface-variant": "#3f4a3e",
+                        "on-secondary-container": "#25712f",
+                        "surface-container-high": "#e4eadf",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#00531e",
+                        "on-background": "#171d17",
+                        "primary-container": "#0c8738",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#b6ccbe",
+                        "tertiary-container": "#65796e",
+                        "on-tertiary-container": "#f5fff7",
+                        "on-primary-container": "#f7fff2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin-mobile": "20px",
+                        "md": "16px",
+                        "base": "4px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Lexend"],
+                        "label-lg": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "display-lg": ["Lexend"],
+                        "title-lg": ["Lexend"],
+                        "body-md": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-lg": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f5fbf0;
+            color: #171d17;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface shadow-sm docked full-width flex justify-between items-center w-full px-margin-mobile py-sm max-w-full">
+<div class="flex items-center gap-md">
+<img alt="Shaale-Vikas Logo" class="h-10 w-10 object-contain" data-alt="A professional and minimal logo for Shaale-Vikas, featuring abstract shapes that suggest a growing tree being nurtured by hands. The design uses a deep primary green and soft light green palette, set against a clean white background. The aesthetic is modern Material 3, emphasizing trust, education, and community support in a corporate NGO style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArMaEbwb16C03CRwFJr5nWXG3lm8XdYoJn8qT4JAmtqfh5okDQmtm6qQCxAvI9e3Mh20EGA2j16V0SyRvg0R0j3J582s6ZJl2s4BeuuPAbTFvXNtkc8BK0Ooa7zExEWjM3msgNtpo16-GnYgq0AMQa7M0UIvnZcJMdpEtuodanWTMG4KS3aq3_l5trLd1f6MoUkO4KMdrnwpEfIzv_7A7YGhTSmjY3l7txwB1WhD8eV7gWxOpzlv09XNDA34kHy0_ZINXZ098CaQ"/>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Shaale-Vikas</h1>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold overflow-hidden border-2 border-outline-variant">
+<img class="h-full w-full object-cover" data-alt="Close-up portrait of a professional school administrator with a warm, trustworthy expression. The individual is photographed in soft, natural daylight with a blurred modern office background. The lighting is clean and high-key, aligning with the sophisticated, corporate NGO brand identity of the app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Sua2jZC6YWo7zwWAbsEjHxjrrReT7baVYOPyJKTPvMqeLxBtNFfVU_Um7txmSJqb_2ZbbdLIw_5m_G7IYlrhufEJd5sCh4vS3_4Oa2QUewuDqYjpwEB03Q8OQtY79TkS4_4cyh3NaV-tR6iciZd8ZA1WU2gQqvcIW8PCelLOebqcT9x7-AxnfrMpfKb9LwfMtGyzDiJ_anKvNFcJJpffDVvREsWzEFXm0fGK98_ch3d6Rq50grdjL5JZi4HMMrsTIPWBqO_zjg"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-margin-mobile max-w-2xl mx-auto space-y-lg">
+<!-- Hero Section -->
+<section>
+<h2 class="font-display-lg text-display-lg text-primary mb-xs">Our Impact</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Witness the transformation of rural education through collective alumni action.</p>
+</section>
+<!-- Stats Bento Card -->
+<div class="grid grid-cols-2 gap-md">
+<div class="col-span-2 bg-surface-container-lowest rounded-[20px] p-lg shadow-[0_4px_12px_rgba(0,0,0,0.06)] border border-outline-variant/10">
+<div class="flex items-center justify-between mb-sm">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider">Overall Impact</span>
+<span class="material-symbols-outlined text-primary" data-icon="auto_graph">auto_graph</span>
+</div>
+<div class="text-4xl font-bold text-on-surface mb-xs">42 Schools</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Fully renovated and equipped since 2023.</p>
+</div>
+<div class="bg-primary-container rounded-[20px] p-md shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="groups">groups</span>
+<div>
+<div class="text-2xl font-bold text-on-primary-container">1.2k+</div>
+<div class="font-label-lg text-label-lg text-on-primary-container/80">Active Alumni</div>
+</div>
+</div>
+<div class="bg-secondary-container rounded-[20px] p-md shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="currency_rupee">currency_rupee</span>
+<div>
+<div class="text-2xl font-bold text-on-secondary-container">8.5M</div>
+<div class="font-label-lg text-label-lg text-on-secondary-container/80">Funds Raised</div>
+</div>
+</div>
+</div>
+<!-- Section Title -->
+<div class="flex items-center justify-between mt-xl">
+<h3 class="font-title-lg text-title-lg text-on-surface">Completed Projects</h3>
+<span class="font-label-lg text-label-lg text-primary">View All</span>
+</div>
+<!-- Project Card 1: Split Layout -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.06)] border border-outline-variant/10 group">
+<!-- Split Before/After Image Section -->
+<div class="relative h-56 flex overflow-hidden">
+<div class="w-1/2 relative">
+<img class="h-full w-full object-cover grayscale brightness-75" data-alt="A photo showing a dilapidated rural classroom before renovation. The walls have peeling paint, the lighting is dim, and the wooden benches are worn and broken. The scene is dusty and neglected, captured in a realistic, unpolished documentary style to emphasize the initial state of the facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChKFWpapoeYOUwyi97VtLdFaF2q5sI76qa6s7JVzQn19W_0dCZBogOJm2fKK5Izb7QqqWJtx8fuQWiMyqDbtlNzpoddjjm6wDoOozUSX5AqtFUV4syEMiIpoiKxK767CZV2iEKtffmJnEKtMXEs9McfwCNtJGHiUKRTtQ7SsE40GjCmj5aZJkTfvOPQT8JzF0EOmahPhStA22aT-BzdKrBw6ruKaJKKD4uyF3n3RCbt_0yseb9ibpYUtRfK689COh0ARZ7gT1C0Q"/>
+<div class="absolute bottom-2 left-2 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-0.5 rounded-full uppercase font-bold tracking-widest">Before</div>
+</div>
+<div class="w-1/2 relative border-l-2 border-white/20">
+<img class="h-full w-full object-cover" data-alt="A bright, modernly renovated classroom filled with vibrant light. The walls are painted in clean white and soft greens, featuring new ergonomic desks, bright LED lighting, and colorful educational wall art. The room looks welcoming, professional, and technologically ready, embodying a high-end Material 3 design philosophy for rural education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPJbHWTHWrartxis3jvZUJ4Z-9UFWyONCoj8yhNACKtPztc7kyQlZgWTjjI-rTYWTGt-pn4Grq4zB75vJlWgWeKMZUQ6oJT98GE67fSGJCrx7WLeyoDw9QzmsoKpqxJ5jcV4j842WeG6UmNEMDaHVQR7oDXnQtApoVG_dgOctt9v87O4dA0cbqpA23Gksn8Hw6tmCFj9pi3ivZosuHsnerNJ1-m3fSjcYShZ321lui8EWtfkkCrkQQHuxrMrOfDLXtkP1fFk9uPQ"/>
+<div class="absolute bottom-2 right-2 bg-primary/80 backdrop-blur-md text-white text-[10px] px-2 py-0.5 rounded-full uppercase font-bold tracking-widest">After</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-white text-primary p-1 rounded-full shadow-lg border border-primary/20">
+<span class="material-symbols-outlined" data-icon="compare">compare</span>
+</div>
+</div>
+</div>
+<!-- Project Details -->
+<div class="p-md space-y-sm">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface">Govt. High School, Tumakuru</h4>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-base">
+<span class="material-symbols-outlined text-[16px]" data-icon="calendar_today">calendar_today</span>
+                            Completed Dec 12, 2023
+                        </p>
+</div>
+<div class="bg-surface-container-high px-sm py-1 rounded-lg border border-outline-variant/30">
+<span class="font-label-lg text-label-lg text-primary">URGENT FIX</span>
+</div>
+</div>
+<div class="flex gap-gutter py-sm border-y border-outline-variant/10">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Funds Raised</p>
+<p class="font-title-lg text-title-lg text-primary">₹4,20,000</p>
+</div>
+<div class="flex-1 border-l border-outline-variant/10 pl-gutter">
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Alumni Contributors</p>
+<p class="font-title-lg text-title-lg text-secondary">156 Donors</p>
+</div>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-low p-sm rounded-xl">
+<span class="material-symbols-outlined text-primary" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+<p class="font-body-md text-body-md text-on-secondary-container">This project was completed through alumni support.</p>
+</div>
+<button class="w-full bg-primary text-white py-md rounded-xl font-semibold flex items-center justify-center gap-sm hover:opacity-90 active:scale-[0.98] transition-all">
+                    View Success Story
+                    <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Project Card 2: Split Layout -->
+<div class="bg-surface-container-lowest rounded-[20px] overflow-hidden shadow-[0_4px_12px_rgba(0,0,0,0.06)] border border-outline-variant/10">
+<div class="relative h-56 flex overflow-hidden">
+<div class="w-1/2 relative">
+<img class="h-full w-full object-cover grayscale brightness-75" data-alt="An outdated school library with empty, dusty shelves and a few torn books. The lighting is harsh and the furniture is mismatched and broken. The environment looks stagnant and uninspiring, presented in a low-key, monochromatic tone to highlight the need for intervention." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRu3okZYIA4co_DUVrNEwYuiMeZyZydL71kiFhMzuPQavI8skxr-mQOYwkKEMcTpH5FAHxYDK3IWoyXBQ4ppwmcJ7E5MghrE6sRh38mUgZXrfhNfI4tk39O0aWrcw2uZGL_jyRHvAUL6-9YRs4T8AiE_4-aNh9DMhg_HP4zY1CzcmUF1Hp08M0gOFtUA0YXxsc9hglj-DCVSRe63V9KWiXDOzmHvqNA8zfWqodDL2PXP3FA3OUhgCdgVlJebth1T8P7bNchBnhvg"/>
+<div class="absolute bottom-2 left-2 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-0.5 rounded-full uppercase font-bold tracking-widest">Before</div>
+</div>
+<div class="w-1/2 relative border-l-2 border-white/20">
+<img class="h-full w-full object-cover" data-alt="A modern, high-tech school library and media center featuring clean lines, light wood textures, and vibrant green accents. The space is filled with new books, several computer stations, and comfortable bean bags for reading. The lighting is soft and inviting, reflecting a progressive educational atmosphere in a modern Material 3 style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5Qqa-qF5QmSI9hHWIsAMsIRYHdg30dCUtO_W3PQjs2r9tKFtmCuOw_v2Dy8fAbcWzbqnVmh7K_4-LCDonh665gZeKMmGF6RcubEwFyYgTXVPllRh7Bj5jKSZOdO-27p_lZfve27ecvvL15CD5rBPfPEhIn6qTuviwy2pdB2UXKvbT28FS5BOmAUxXzFXkvKVYrrE6dMWNaCnkXBs4TTo2DmVMlUYAT42_vbDnIxq3Ox0RXplgG5t4NVnff6N1uZaVnIkBNy5KQw"/>
+<div class="absolute bottom-2 right-2 bg-primary/80 backdrop-blur-md text-white text-[10px] px-2 py-0.5 rounded-full uppercase font-bold tracking-widest">After</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-white text-primary p-1 rounded-full shadow-lg border border-primary/20">
+<span class="material-symbols-outlined" data-icon="compare">compare</span>
+</div>
+</div>
+</div>
+<div class="p-md space-y-sm">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface">Zilla Parishad Library, Mandya</h4>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-base">
+<span class="material-symbols-outlined text-[16px]" data-icon="calendar_today">calendar_today</span>
+                            Completed Oct 28, 2023
+                        </p>
+</div>
+<div class="bg-tertiary-container px-sm py-1 rounded-lg">
+<span class="font-label-lg text-label-lg text-on-tertiary-container">LITERACY</span>
+</div>
+</div>
+<div class="flex gap-gutter py-sm border-y border-outline-variant/10">
+<div class="flex-1">
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Funds Raised</p>
+<p class="font-title-lg text-title-lg text-primary">₹2,85,000</p>
+</div>
+<div class="flex-1 border-l border-outline-variant/10 pl-gutter">
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Alumni Contributors</p>
+<p class="font-title-lg text-title-lg text-secondary">84 Donors</p>
+</div>
+</div>
+<div class="flex items-center gap-sm bg-surface-container-low p-sm rounded-xl">
+<span class="material-symbols-outlined text-primary" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+<p class="font-body-md text-body-md text-on-secondary-container">This project was completed through alumni support.</p>
+</div>
+<button class="w-full bg-secondary-container text-on-secondary-container py-md rounded-xl font-semibold flex items-center justify-center gap-sm hover:bg-secondary-fixed transition-colors">
+                    View Success Story
+                    <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-sm pb-md pt-sm bg-surface-container-lowest shadow-[0_-4px_12px_rgba(0,0,0,0.06)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-label-lg text-label-lg">Needs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-label-lg text-label-lg">Add</span>
+</a>
+<!-- ACTIVE TAB: Impact -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-6 py-1 active:scale-90 transition-transform duration-200 shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill">favorite</span>
+<span class="font-label-lg text-label-lg">Impact</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="font-label-lg text-label-lg">Hall of Fame</span>
+</a>
+</nav>
+</body></html>
